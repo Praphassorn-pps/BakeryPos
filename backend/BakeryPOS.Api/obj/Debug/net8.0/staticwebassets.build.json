@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "LtP4rRBE67C8rP2cWiXRrVcG/PYi8Dnp+Qx27gwoz3o=",
+  "Source": "BakeryPOS.Api",
+  "BasePath": "_content/BakeryPOS.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

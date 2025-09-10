@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BakeryPOS.Api", "BakeryPOS.Api\BakeryPOS.Api.csproj", "{3957404E-7A13-E421-ABC1-8A95B0283467}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3957404E-7A13-E421-ABC1-8A95B0283467}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3957404E-7A13-E421-ABC1-8A95B0283467}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3957404E-7A13-E421-ABC1-8A95B0283467}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3957404E-7A13-E421-ABC1-8A95B0283467}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E2D95C64-5B61-41BF-A877-5E63483E9ADF}
+	EndGlobalSection
+EndGlobal

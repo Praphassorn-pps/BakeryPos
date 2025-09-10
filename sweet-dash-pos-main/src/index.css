@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Bakery POS Design System - Warm, inviting colors inspired by artisan bakeries */
+
+@layer base {
+  :root {
+    /* Base colors - Cream and warm neutrals */
+    --background: 45 25% 98%;
+    --foreground: 25 15% 15%;
+
+    /* Cards and surfaces - Soft cream tones */
+    --card: 45 20% 96%;
+    --card-foreground: 25 15% 20%;
+
+    --popover: 45 20% 97%;
+    --popover-foreground: 25 15% 15%;
+
+    /* Primary - Warm golden brown */
+    --primary: 30 45% 35%;
+    --primary-foreground: 45 25% 98%;
+
+    /* Secondary - Soft rose/pink */
+    --secondary: 350 30% 88%;
+    --secondary-foreground: 25 20% 25%;
+
+    /* Muted tones - Light cream */
+    --muted: 45 15% 92%;
+    --muted-foreground: 25 12% 45%;
+
+    /* Accent - Warm caramel */
+    --accent: 35 40% 75%;
+    --accent-foreground: 25 20% 20%;
+
+    /* Destructive - Soft red */
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 45 25% 98%;
+
+    /* Borders and inputs - Subtle warm tones */
+    --border: 40 15% 85%;
+    --input: 40 15% 90%;
+    --ring: 30 45% 35%;
+
+    /* Success color - Fresh green like herbs */
+    --success: 95 35% 45%;
+    --success-foreground: 45 25% 98%;
+
+    /* Bakery-specific colors */
+    --bakery-cream: 45 35% 95%;
+    --bakery-rose: 350 40% 85%;
+    --bakery-caramel: 35 50% 65%;
+    --bakery-chocolate: 25 25% 25%;
+    --bakery-gold: 45 65% 75%;
+
+    /* Gradients */
+    --gradient-warm: linear-gradient(135deg, hsl(45 35% 95%), hsl(350 30% 88%));
+    --gradient-gold: linear-gradient(135deg, hsl(45 65% 75%), hsl(35 50% 65%));
+    --gradient-subtle: linear-gradient(180deg, hsl(45 25% 98%), hsl(45 20% 96%));
+
+    /* Shadows */
+    --shadow-warm: 0 10px 30px -10px hsl(30 45% 35% / 0.15);
+    --shadow-glow: 0 0 40px hsl(45 65% 75% / 0.3);
+    --shadow-subtle: 0 2px 10px hsl(25 15% 15% / 0.05);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode - Warm chocolate and coffee tones */
+    --background: 25 20% 12%;
+    --foreground: 45 25% 90%;
+
+    --card: 25 20% 15%;
+    --card-foreground: 45 25% 88%;
+
+    --popover: 25 20% 14%;
+    --popover-foreground: 45 25% 90%;
+
+    --primary: 45 65% 75%;
+    --primary-foreground: 25 20% 12%;
+
+    --secondary: 25 15% 25%;
+    --secondary-foreground: 45 25% 88%;
+
+    --muted: 25 15% 20%;
+    --muted-foreground: 45 15% 65%;
+
+    --accent: 35 40% 55%;
+    --accent-foreground: 45 25% 90%;
+
+    --destructive: 0 65% 60%;
+    --destructive-foreground: 45 25% 90%;
+
+    --border: 25 15% 25%;
+    --input: 25 15% 22%;
+    --ring: 45 65% 75%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
